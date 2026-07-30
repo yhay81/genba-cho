@@ -1,0 +1,16 @@
+{
+  "name": "現場帖",
+  "short_name": "現場帖",
+  "description": "ライブやイベントの申込、入金、発券、費用、参加履歴、感想を端末内に残す現場ノート",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#110f17",
+  "theme_color": "#17131f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
